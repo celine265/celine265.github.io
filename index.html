@@ -1,10 +1,282 @@
 <!DOCTYPE html>
-<html>
+
+<html lang="en">
 <head>
-    <title>Celina Bulyar</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Celina Bulyar | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:white;
+line-height:1.7;
+}
+
+header{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:10px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+font-size:1.2rem;
+color:#cbd5e1;
+max-width:700px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 28px;
+background:#38bdf8;
+color:#0f172a;
+font-weight:600;
+text-decoration:none;
+border-radius:10px;
+}
+
+section{
+padding:80px 10%;
+}
+
+.section-title{
+font-size:2.5rem;
+margin-bottom:25px;
+color:#38bdf8;
+}
+
+.about{
+max-width:900px;
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+}
+
+.skill{
+background:#1e293b;
+padding:10px 18px;
+border-radius:25px;
+border:1px solid #334155;
+}
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project{
+background:#1e293b;
+padding:25px;
+border-radius:16px;
+transition:0.3s;
+}
+
+.project:hover{
+transform:translateY(-8px);
+}
+
+.project h3{
+color:#38bdf8;
+margin-bottom:10px;
+}
+
+.contact{
+text-align:center;
+}
+
+footer{
+background:#020617;
+padding:25px;
+text-align:center;
+color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:2.5rem;
+}
+
+.section-title{
+font-size:2rem;
+}
+
+}
+</style>
+
 </head>
+
 <body>
-    <h1>Hello, I'm Celina Bulyar!</h1>
-    <p>My portfolio website is coming soon.</p>
+
+<header>
+<div class="hero">
+
+<h1>Hi, I'm <span>Celina Bulyar</span></h1>
+
+<p>
+Web Developer • Flutter Developer • Aspiring Data Analyst • Community-Focused Innovator
+</p>
+
+<a href="#" class="btn">Download CV</a>
+
+</div>
+</header>
+
+<section>
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about">
+
+<p>
+Hello! I'm Celina Bulyar, an aspiring software developer and data analyst from Kenya. I enjoy creating digital solutions that solve real-world problems and make a positive impact in communities.
+</p>
+
+<br>
+
+<p>
+My interests include web development, Flutter application development, data analysis, technology for social impact, health awareness, and financial empowerment. I am continuously learning and building projects that strengthen my skills while helping others.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Skills</h2>
+
+<div class="skills">
+
+<div class="skill">Flutter</div>
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Git</div>
+<div class="skill">GitHub</div>
+<div class="skill">Responsive Web Design</div>
+
+<div class="skill">Data Analysis</div>
+<div class="skill">Microsoft Excel</div>
+<div class="skill">Data Cleaning</div>
+<div class="skill">Data Visualization</div>
+<div class="skill">Power BI (Learning)</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Projects</h2>
+
+<div class="projects">
+
+<div class="project">
+<h3>Healthy Start Samburu</h3>
+<p>
+A community-focused website that promotes health awareness, education, and access to important information for families and communities.
+</p>
+</div>
+
+<div class="project">
+<h3>Digital Notebook</h3>
+<p>
+A productivity application that helps users organize notes, ideas, and information in a simple and accessible way.
+</p>
+</div>
+
+<div class="project">
+<h3>Expense Tracker</h3>
+<p>
+An application designed to help users track spending habits, manage expenses, and improve personal financial management.
+</p>
+</div>
+
+<div class="project">
+<h3>Mawemaji Application</h3>
+<p>
+A digital solution developed to address practical user and community needs through accessible technology.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Data Analysis Journey</h2>
+
+<p>
+Alongside software development, I am building my skills in data analysis. I enjoy working with data to uncover insights, support decision-making, and solve problems. My current learning focuses on Excel, data cleaning, data visualization, and analytical thinking.
+</p>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Career Goal</h2>
+
+<p>
+My goal is to become a skilled Software Developer and Data Analyst who uses technology and data to create innovative solutions that improve lives and strengthen communities.
+</p>
+
+</section>
+
+<section class="contact">
+
+<h2 class="section-title">Let's Connect</h2>
+
+<p>Email: bulyarcelina@gmail.com</p>
+    
+<p>Phone: +254797616664</p>
+    
+<p>GitHub: github.com/celine265</p>
+
+<a class="btn" href="https://github.com/celine265">
+Visit My GitHub
+</a>
+
+</section>
+
+<footer>
+
+<p>© 2026 Celina Bulyar. All Rights Reserved.</p>
+
+</footer>
+
 </body>
 </html>
